@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Резервация и контакти – Ресторант Панорама</title>
+    <meta name="description" content="Направете резервация в ресторант „Панорама“ в Брестник. Работно време, телефон, адрес и карта.">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600&amp;family=Open+Sans:wght@400;600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html">Панорама</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">Меню</button>
+        <nav>
+            <ul id="main-menu" class="nav-list">
+                <li><a href="index.html">Начало</a></li>
+                <li><a href="menu.html">Меню</a></li>
+                <li><a href="reservation.html" aria-current="page">Резервация</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Резервация и контакти</h1>
+
+        <div class="reservation-layout">
+            <section>
+                <h2>Направете резервация</h2>
+                <form id="reservation-form" class="form">
+                    <div class="field">
+                        <label for="name">Име *</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="error"></span>
+                    </div>
+                    <div class="field">
+                        <label for="email">Имейл *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error"></span>
+                    </div>
+                    <div class="field">
+                        <label for="phone">Телефон *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="0888 123 456" required>
+                        <span class="error"></span>
+                    </div>
+                    <div class="field">
+                        <label for="date">Дата *</label>
+                        <input type="date" id="date" name="date" required>
+                        <span class="error"></span>
+                    </div>
+                    <div class="field">
+                        <label for="time">Час</label>
+                        <input type="time" id="time" name="time" min="17:00" max="22:00">
+                        <span class="error"></span>
+                    </div>
+                    <div class="field">
+                        <label for="guests">Брой гости</label>
+                        <input type="number" id="guests" name="guests" min="1" max="50" value="2">
+                        <span class="error"></span>
+                    </div>
+                    <div class="field">
+                        <label for="occasion">Повод</label>
+                        <select id="occasion" name="occasion">
+                            <option value="dinner">Вечеря</option>
+                            <option value="birthday">Рожден ден</option>
+                            <option value="wedding">Сватба</option>
+                            <option value="company">Фирмено парти</option>
+                            <option value="other">Друго</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="notes">Бележка</label>
+                        <textarea id="notes" name="notes" rows="4"></textarea>
+                    </div>
+                    <button class="button" type="submit">Изпрати</button>
+                    <p id="form-message" class="form-message"></p>
+                </form>
+            </section>
+
+            <div>
+                <section>
+                    <h2>Работно време</h2>
+                    <table class="hours-table">
+                        <caption>Работно време на ресторанта</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Ден</th>
+                                <th scope="col">Часове</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Понеделник</td><td>17:00 – 23:00</td></tr>
+                            <tr><td>Вторник</td><td>17:00 – 23:00</td></tr>
+                            <tr><td>Сряда</td><td>17:00 – 23:00</td></tr>
+                            <tr><td>Четвъртък</td><td>17:00 – 23:00</td></tr>
+                            <tr><td>Петък</td><td>17:00 – 23:00</td></tr>
+                            <tr><td>Събота</td><td>17:00 – 23:00</td></tr>
+                            <tr><td>Неделя</td><td>17:00 – 23:00</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section>
+                    <h2>Контакти</h2>
+                    <address>
+                        с. Брестник, обл. Пловдив<br>
+                        Телефон: <a href="tel:+359898546558">0898 546 558</a><br>
+                        <a href="https://maps.app.goo.gl/krSe4gF8EgrVPShf9">Вижте ни в Google Maps</a><br>
+                        <a href="https://www.facebook.com/profile.php?id=100063564761293">Страница във Facebook</a>
+                    </address>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Ресторант „Панорама“, с. Брестник, обл. Пловдив</p>
+        <p>Тел.: <a href="tel:+359898546558">0898 546 558</a> | <a href="https://www.facebook.com/profile.php?id=100063564761293">Facebook</a> | <a href="index.html#credits">Източници на снимките</a></p>
+        <p>&copy; 2026 Ресторант „Панорама“</p>
+    </footer>
+</body>
+</html>

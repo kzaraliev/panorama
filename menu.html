@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Меню – Ресторант Панорама</title>
+    <meta name="description" content="Менюто на ресторант „Панорама“ в Брестник – салати, основни ястия, скара и десерти с цени.">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600&amp;family=Open+Sans:wght@400;600&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html">Панорама</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">Меню</button>
+        <nav>
+            <ul id="main-menu" class="nav-list">
+                <li><a href="index.html">Начало</a></li>
+                <li><a href="menu.html" aria-current="page">Меню</a></li>
+                <li><a href="reservation.html">Резервация</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Меню</h1>
+        <p>Традиционни български ястия, приготвени от прясно сезонно месо и зеленчуци.</p>
+
+        <section>
+            <h2>Ястия и цени</h2>
+            <div class="filters">
+                <button type="button" class="filter-button active" data-filter="all">Всички</button>
+                <button type="button" class="filter-button" data-filter="salads">Салати</button>
+                <button type="button" class="filter-button" data-filter="main">Основни</button>
+                <button type="button" class="filter-button" data-filter="bbq">Скара</button>
+                <button type="button" class="filter-button" data-filter="desserts">Десерти</button>
+            </div>
+
+            <table class="menu-table">
+                <caption>Меню на ресторант „Панорама“</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Ястие</th>
+                        <th scope="col">Описание</th>
+                        <th scope="col">Цена</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-category="salads">
+                        <td>Шопска салата</td>
+                        <td>Домати, краставици, печени чушки, лук и сирене</td>
+                        <td>5,50 €</td>
+                    </tr>
+                    <tr data-category="salads">
+                        <td>Овчарска салата</td>
+                        <td>Шопска салата с шунка, гъби, яйце и кашкавал</td>
+                        <td>6,50 €</td>
+                    </tr>
+                    <tr data-category="salads">
+                        <td>Снежанка</td>
+                        <td>Цедено мляко, краставици, чесън и копър</td>
+                        <td>4,50 €</td>
+                    </tr>
+                    <tr data-category="main">
+                        <td>Свинска каварма</td>
+                        <td>Свинско месо, лук, гъби и чушки в гювече</td>
+                        <td>9,90 €</td>
+                    </tr>
+                    <tr data-category="main">
+                        <td>Пълнени чушки</td>
+                        <td>Чушки с кайма и ориз, с бял сос</td>
+                        <td>8,50 €</td>
+                    </tr>
+                    <tr data-category="main">
+                        <td>Пиле с картофи</td>
+                        <td>Пилешко бутче, печено с картофи</td>
+                        <td>9,50 €</td>
+                    </tr>
+                    <tr data-category="bbq">
+                        <td>Кебапчета (3 бр.)</td>
+                        <td>С гарнитура от пържени картофи</td>
+                        <td>4,80 €</td>
+                    </tr>
+                    <tr data-category="bbq">
+                        <td>Кюфтета (3 бр.)</td>
+                        <td>С гарнитура от пържени картофи</td>
+                        <td>4,80 €</td>
+                    </tr>
+                    <tr data-category="bbq">
+                        <td>Свинска пържола</td>
+                        <td>Пържола на скара с печени зеленчуци</td>
+                        <td>10,50 €</td>
+                    </tr>
+                    <tr data-category="bbq">
+                        <td>Пилешки шишчета</td>
+                        <td>Пилешко филе, чушки и лук на шиш</td>
+                        <td>8,90 €</td>
+                    </tr>
+                    <tr data-category="desserts">
+                        <td>Баклава</td>
+                        <td>Домашна баклава с орехи и сироп</td>
+                        <td>4,00 €</td>
+                    </tr>
+                    <tr data-category="desserts">
+                        <td>Палачинка</td>
+                        <td>С мед и орехи</td>
+                        <td>4,50 €</td>
+                    </tr>
+                    <tr data-category="desserts">
+                        <td>Мляко с ориз</td>
+                        <td>С канела</td>
+                        <td>3,50 €</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="note">Цените са примерни и може да се различават от актуалните в ресторанта.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Ресторант „Панорама“, с. Брестник, обл. Пловдив</p>
+        <p>Тел.: <a href="tel:+359898546558">0898 546 558</a> | <a href="https://www.facebook.com/profile.php?id=100063564761293">Facebook</a> | <a href="index.html#credits">Източници на снимките</a></p>
+        <p>&copy; 2026 Ресторант „Панорама“</p>
+    </footer>
+</body>
+</html>
